@@ -6,7 +6,7 @@ The goal of this project was to see whether a model could sort pitches into the 
 
 I used kmeans clustering in R, a method that sorts data points into a chosen number of groups (called k) based on how similar their measurements are, and tested which combination of measurements did the best job. The four predictors were **velocity, induced vertical break, horizontal break, and spin rate**. The pitch type labels were hidden from the model and only used afterward to score how well it did.
 
-**Full writeup:** [Clustering_Pitch_Types_kmeans_2026.docx](Clustering_Pitch_Types_kmeans_2026.docx)
+**Full writeup:** [Clustering Pitch Types kmeans 2026.pdf](Clustering%20Pitch%20Types%20kmeans%202026.pdf)
 
 ## Key Results
 
